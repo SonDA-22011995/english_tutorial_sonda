@@ -9,6 +9,11 @@
     - [Four Predicate Patterns](#four-predicate-patterns)
       - [Overview](#overview)
       - [Monotransitive: One direct object](#monotransitive-one-direct-object)
+      - [Ditransitive: Indirect object + Direct object](#ditransitive-indirect-object--direct-object)
+      - [Intransitive: No direct object](#intransitive-no-direct-object)
+      - [Linking verb + Subject complement](#linking-verb--subject-complement)
+        - [Other common linking verbs include](#other-common-linking-verbs-include)
+      - [Comparison of the Four Patterns](#comparison-of-the-four-patterns)
   - [Core Formula](#core-formula)
   - [Building Complexity](#building-complexity)
 - [Word types](#word-types)
@@ -106,6 +111,118 @@
 - Remember: A direct object does not always receive a physical action.
   - For example: Maya knows the answer
     - The answer is still the direct objec
+
+#### Ditransitive: Indirect object + Direct object
+
+- A ditransitive pattern contains:
+  - Subject
+  - Verb
+  - Indirect object
+  - Direct object
+- "Di" means two.
+- Example: Jeff gave Dan the cake
+
+| Sentence Element | Word/Phrase | Function            |
+| ---------------- | ----------- | ------------------- |
+| Subject          | Jeff        | Performs the action |
+| Verb             | Gave        | Action              |
+| Indirect Object  | Dan         | Receives the cake   |
+| Direct Object    | The cake    | Thing being given   |
+
+- **Important**: The indirect object usually identifies the person receiving something or benefiting from an action. It appears alongside a direct object in this pattern.
+
+#### Intransitive: No direct object
+
+- An intransitive verb does not take a direct object.
+- However, the sentence can still be complete.
+- Example 1: "She cried at home."
+  - Subject: She
+  - Verb: Cried
+  - At home: Prepositional phrase indicating place.
+- Example 2: "He slept after dinner."
+  - Subject: He
+  - Verb: Slept
+  - After dinner: Prepositional phrase indicating time.
+- Example 3: "Our car blew up down the street."
+  - Subject: Our car
+  - Verb phrase: Blew up
+  - Down the street: Prepositional phrase indicating place.
+
+#### Linking verb + Subject complement
+
+- A linking verb connects the subject to information that identifies or describes it.
+- Example: Eric is a doctor
+
+| Sentence Element   | Word/Phrase | Function                       |
+| ------------------ | ----------- | ------------------------------ |
+| Subject            | Eric        | Subject                        |
+| Linking Verb       | Is          | Connects subject to complement |
+| Subject Complement | A doctor    | Identifies Eric                |
+
+- Important: A subject complement is NOT a direct object.
+  - Why? Because "a doctor" identifies the subject (Eric), rather than receiving an action.
+
+##### Other common linking verbs include
+
+- Be Verbs are used to connect the subject to a noun, adjective, or phrase that identifies or describes the subject. 
+  - They express identity, characteristics, conditions, or states.
+
+| Linking Verb | Example                |
+| ------------ | ---------------------- |
+| Am           | I am happy.            |
+| Is           | She is beautiful.      |
+| Are          | They are students.     |
+| Was          | He was tired.          |
+| Were         | We were excited.       |
+| Be           | You should be careful. |
+| Been         | She has been sick.     |
+| Being        | He is being quiet.     |
+
+- Sense verbs describe how something or someone appears, sounds, smells, tastes, or feels through the senses. They connect the subject to a description or characteristic
+
+| Linking Verb | Example                    |
+| ------------ | -------------------------- |
+| Look         | You look tired.            |
+| Sound        | That sounds interesting.   |
+| Smell        | The flowers smell sweet.   |
+| Taste        | The soup tastes delicious. |
+| Feel         | I feel happy.              |
+
+- Change of State / State / Appearance
+  - These verbs describe a change in condition, the continuation of a state, or the way something or someone appears. 
+  - They connect the subject to its resulting or existing condition
+
+| Linking Verb | Example                    |
+| ------------ | -------------------------- |
+| Become       | He became a doctor.        |
+| Get          | She got angry.             |
+| Grow         | The weather grew colder.   |
+| Turn         | The leaves turned yellow.  |
+| Go           | The milk went bad.         |
+| Fall         | He fell asleep.            |
+| Seem         | She seems happy.           |
+| Appear       | He appears nervous.        |
+| Remain       | They remained silent.      |
+| Stay         | Please stay calm.          |
+| Keep         | Keep calm.                 |
+| Prove        | The theory proved correct. |
+
+#### Comparison of the Four Patterns
+
+- Abbreviations:
+  - S = Subject
+  - V = Verb
+  - DO = Direct Object
+  - IO = Indirect Object
+  - LV = Linking Verb
+  - SC = Subject Complement
+
+| Pattern        | Structure       | Example                 |
+| -------------- | --------------- | ----------------------- |
+| Monotransitive | S + V + DO      | Jeff kicked the ball.   |
+| Ditransitive   | S + V + IO + DO | Jeff gave Dan the cake. |
+| Intransitive   | S + V           | She cried.              |
+| Linking        | S + LV + SC     | Eric is a doctor.       |
 
 ## Core Formula
 
