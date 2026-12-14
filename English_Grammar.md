@@ -3,6 +3,12 @@
   - [The Subject](#the-subject)
   - [The Predicate](#the-predicate)
   - [Object](#object)
+    - [Transitive vs. Intransitive Verbs](#transitive-vs-intransitive-verbs)
+      - [Transitive verbs](#transitive-verbs)
+      - [Intransitive verbs](#intransitive-verbs)
+    - [Four Predicate Patterns](#four-predicate-patterns)
+      - [Overview](#overview)
+      - [Monotransitive: One direct object](#monotransitive-one-direct-object)
   - [Core Formula](#core-formula)
   - [Building Complexity](#building-complexity)
 - [Word types](#word-types)
@@ -52,6 +58,54 @@
 - Example: In "The dog runs down the street," runs down the street is the predicate (runs = verb; street = object).
 
 ## Object
+
+### Transitive vs. Intransitive Verbs
+
+- **Important**: The same verb can be transitive or intransitive depending on how it is used in a particular sentence.
+
+#### Transitive verbs
+
+- A transitive verb takes a direct object.
+- Example: "Mia opened the door."
+  - Subject: Mia
+  - Verb: opened
+  - Direct object: the door
+  - Question: Mia opened what? → The door.
+
+#### Intransitive verbs
+
+- An intransitive verb does not take a direct object.
+- Example: "The door opened."
+  - Subject: The door
+  - Verb: opened
+  - Direct object: None
+
+### Four Predicate Patterns
+
+#### Overview
+
+- The four patterns are:
+  - A verb with one direct object (Monotransitive).
+  - A verb with an indirect object and a direct object (Ditransitive).
+  - A verb with no direct object (Intransitive).
+  - A linking verb connecting the subject to a subject complement.
+- These are four valid grammatical patterns, not levels of sentence quality.
+
+#### Monotransitive: One direct object
+
+- A monotransitive pattern contains a subject, a transitive verb, and one direct object.
+- "Mono" means one.
+- Example: Jeff kicked the ball
+
+| Sentence Element | Word/Phrase | Function            |
+| ---------------- | ----------- | ------------------- |
+| Subject          | Jeff        | Performs the action |
+| Verb             | Kicked      | Action              |
+| Direct Object    | The ball    | Receives the action |
+
+- Remember: A direct object does not always receive a physical action.
+  - For example: Maya knows the answer
+    - The answer is still the direct objec
 
 ## Core Formula
 
